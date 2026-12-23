@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest & środowisko testowe
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Wirtualne środowiska
+.venv/
+venv/
+ENV/
+env/
+
+# SQLite database generated from the CSV files
+*.db
+
+# Konfiguracje edytorów
+.vscode/
+.idea/
